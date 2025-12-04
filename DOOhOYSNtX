@@ -1,0 +1,11 @@
+```python
+import random
+
+activities = ["coding", "reading", "cooking", "exercising", "drawing"]
+time_periods = ["morning", "afternoon", "evening"]
+
+for i in range(10):
+    activity = random.choice(activities)
+    time = random.choice(time_periods)
+    print(f"I enjoy {activity} in the {time}.")
+```
